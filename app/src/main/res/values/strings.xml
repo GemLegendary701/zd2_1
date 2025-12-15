@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Трекер шагов</string>
+    <string name="welcome_title">Трекер шагов</string>
+    <string name="name_hint">Ваше имя</string>
+    <string name="age_hint">Возраст</string>
+    <string name="weight_hint">Вес кг</string>
+    <string name="height_hint">Рост см</string>
+    <string name="start_button">Начать</string>
+    <string name="statistics_title">Статистика</string>
+    <string name="steps_label">Шаги</string>
+    <string name="steps_goal">цель: 10000</string>
+    <string name="distance_label">Дистанция</string>
+    <string name="calories_label">Калории</string>
+    <string name="data_input_button">Ввод данных</string>
+    <string name="list_button">Список</string>
+    <string name="logout_button">Выйти</string>
+    <string name="add_steps_title">Добавить шаги</string>
+    <string name="steps_input_hint">Количество шагов</string>
+    <string name="distance_input_hint">Дистанция (км)</string>
+    <string name="calories_input_hint">Калории</string>
+    <string name="save_button">Сохранить</string>
+    <string name="history_title">История</string>
+    <string name="empty_history">Нет записей</string>
+    <string name="clear_all_button">Очистить все</string>
+    <string name="delete_button">Удалить</string>
+    <string name="km_unit">км</string>
+    <string name="kcal_unit">ккал</string>
+    <string name="steps_unit">шагов</string>
+</resources>
